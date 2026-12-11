@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+html,
+body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes isleRayDrift {
+  0%, 100% {
+    transform: translate3d(-4%, 0, 0) rotate(-14deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate3d(4%, 0, 0) rotate(-9deg);
+    opacity: 0.36;
+  }
+}
+
+@keyframes isleRayDriftSlow {
+  0%, 100% {
+    transform: translate3d(5%, 0, 0) rotate(12deg);
+    opacity: 0.16;
+  }
+  50% {
+    transform: translate3d(-5%, 0, 0) rotate(7deg);
+    opacity: 0.28;
+  }
+}
+
+@keyframes isleBarShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.isle-ray-a {
+  animation: isleRayDrift 13s ease-in-out infinite;
+}
+
+.isle-ray-b {
+  animation: isleRayDriftSlow 18s ease-in-out infinite;
+}
+
+.isle-shimmer {
+  animation: isleBarShimmer 1.8s linear infinite;
+}
